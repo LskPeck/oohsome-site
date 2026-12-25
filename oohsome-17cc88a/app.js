@@ -109,7 +109,7 @@ function showEpisode(i){episode=i;const [id,title,plot]=episodes[i];q('#episode'
 q('#nextEpisode').onclick=()=>showEpisode((episode+1)%episodes.length);
 function showStep(i){how=i;qa('.steps button').forEach((b,j)=>b.setAttribute('aria-expanded',j===i));q('#act').src=sprite('v'+[268,267,245,260][i],paused);q('#act').alt=q('.steps button[aria-expanded="true"] b').textContent}
 qa('.steps button').forEach((b,i)=>b.onclick=()=>showStep(i));
-function motion(){html.classList.toggle('paused',paused);const b=q('#pauseAll');b.title=paused?'Resume motion':'Pause motion';b.setAttribute('aria-label',b.title);b.innerHTML=icon(paused?'play':'pause');showStep(how);showEpisode(episode);if(paused)window.parkOs?.()}
+function motion(){html.classList.toggle('paused',paused);const b=q('#pauseAll');b.title=paused?'Resume motion':'Pause motion';b.setAttribute('aria-label',b.title);b.innerHTML=icon(paused?'play':'pause');showStep(how);showEpisode(episode)}
 q('#pauseAll').onclick=()=>{paused=!paused;motion()};reduced.addEventListener('change',e=>{paused=e.matches;motion()});motion();
 let saved=[];const shelfKey='oohsome-favourites-1';let persistent=true;
 try{saved=JSON.parse(localStorage.getItem(shelfKey)||'[]').filter(find)}catch{persistent=false}
@@ -153,7 +153,7 @@ const title=(s,tag='')=>(tag?'<div class="label">'+esc(tag)+'</div>':'')+'<h2 id
 const btn=(a,label,mod='outline')=>'<button class="btn '+mod+'" data-act="'+a+'">'+label+'</button>';
 function render(name,markup){
  clearTimeout(delay);qa('.transport').forEach(el=>el.remove());page=name;view.innerHTML='<div class="stepview">'+markup+'</div>';q('#back').hidden=historyStack.length===0;
- if(!dialog.open){window.parkOs?.();dialog.showModal()}dialog.scrollTop=0;
+ if(!dialog.open){dialog.showModal()}dialog.scrollTop=0;
  q('#question').focus({preventScroll:true});mark();
  if(!paused&&['age','interest','budget','who'].includes(name)){
   qa('.choices button,.recipientGrid .person',view).forEach((el,i)=>el.animate([{translate:'0 22px',opacity:.05},{translate:'0 0',opacity:1}],{duration:430,delay:i*26,easing:'cubic-bezier(.2,.9,.1,1)',fill:'backwards'}))
