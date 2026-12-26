@@ -223,7 +223,7 @@ function measurePage(){
  const into=mobile?Math.max(ends[3]+270,ends[4]-Math.min(186,h*.213)):ends[4];
  const start=Math.max(ends[3],Math.min(into-190,from.y-h*.18));
  const depart=ends[4]+Math.min(120,(ends[5]-ends[4])*.16);
- const arrive=Math.min(max,Math.max(depart+210,panel.t-h*.21));
+ const arrive=Math.min(max,Math.max(depart+210,panel.t-h*.3));
  g={band,hero,who,items,how,scene,head,caption,panel,picture,end,logo,from,pick,start,into,depart,arrive,S};
  const top=from.t-60,depth=panel.b-top+50;g.top=top;
  mat.setAttribute('viewBox','0 0 '+w+' '+depth);
@@ -370,7 +370,7 @@ function paperFlow(y){
   sheet.setAttribute('stroke-width',num((mobile?1.75:2.5)*weight));
   grain.setAttribute('opacity',num(.116*inked));
   const tint=ease(.10,.79,ua)*(1-ease(.45,.99,ub));
-  sheet.setAttribute('fill',colour(kraft,cream,tint));
+  const dusk=ease(.52,.88,ub);sheet.setAttribute('fill',colour(kraft.map((c,i)=>mix(c,black[i],dusk)),cream,tint));
   // Leave the catalogue tile where it is. The second sheet starts underneath
   // it at exactly the same size, colour, radius and position.
   mat.style.visibility=ua===0?'hidden':'visible';
@@ -389,10 +389,10 @@ function paperFlow(y){
   put(film,'clip-path',reveal===1?'none':'circle('+num(74*reveal)+'% at 50% 50%)');
   place(film,actorX-picture.x,actorY-picture.y,actorW/filmW*(.86+.14*flip),turn);
   const list=ease(.754,.949,ub);
-  put(screen,'--appear',num(list));put(screen,'--inX',px((mobile?0:36)*(1-list)));put(screen,'--inY',px(22*(1-list)));
+  screen.classList.toggle('landed',ub===1);put(screen,'--appear',num(list));put(screen,'--inX',px((mobile?0:36)*(1-list)));put(screen,'--inY',px(22*(1-list)));
  });
  thumbs.forEach((el,i)=>{
-  const r=ease(.732+i*.023,.902+i*.019,ub);
+  const r=ease(.732+i*.017,Math.min(1,.902+i*.019),ub);
   once(el,r,t=>put(el,'--thumbSize',num(.62+.38*t+.025*bell(t))))
  });
  const z=clamp((y-g.end.t+h)/Math.min(h*.32,g.end.h*1.1));

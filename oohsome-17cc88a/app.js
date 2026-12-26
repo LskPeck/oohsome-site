@@ -1,22 +1,12 @@
 'use strict';
 const q=(s,p=document)=>p.querySelector(s),qa=(s,p=document)=>[...p.querySelectorAll(s)];
 const artwork={
- "anim/v190.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/e2823cf1-4a6b-403d-8bcb-1298c8e7dfe7.webp",
  "anim/c-dance.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/11bd8ff7-70bc-4d6c-9bde-43a1db83a333.webp",
  "anim/c-jump.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/348aa877-3015-472d-94e7-6bf8ad76f056.webp",
  "anim/k-bow.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/b6da0eda-6f27-4fed-afa8-78a9ef0ce3ff.webp",
  "anim/k-gift.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/5a2ee083-1739-4ef6-8002-379570446be9.webp",
  "anim/v161.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/2a25bc14-85fb-4918-a3ad-ce91bbadd1c8.webp",
  "anim/v162.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/ef6011eb-738d-4881-9ea8-63dca66d063a.webp",
- "anim/v172.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/ffe4470d-92a4-4949-814b-21d4c3450a02.webp",
- "anim/v174.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/799d7427-2805-40c4-ac65-59b557330b0d.webp",
- "anim/v175.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/7553a759-092f-4f84-8def-954ccd72351f.webp",
- "anim/v176.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/3fb2d044-99fc-4d52-8db2-c7a2e3c60c2c.webp",
- "anim/v181.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/336c98d0-821f-404d-a07c-766e8cdfc86f.webp",
- "anim/v182.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/d5f940fd-49f7-40a7-9b9f-e7b0350fe7bb.webp",
- "anim/v186.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/8e6999af-4490-40d1-a0f7-44d8ebdd6ffa.webp",
- "anim/v189.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/482f158a-9a56-445b-b849-0cc82fd8a6ba.webp",
- "anim/v191.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/12cb8eea-26b3-42fc-b0f6-136fc0234685.webp",
  "anim/v223.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/6466b098-c573-4788-85c6-68f83bd20b6b.webp",
  "anim/v240.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/7512762b-56cb-4d41-89a0-2d53ea90f416.webp",
  "anim/v241.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/a75784d5-a4f6-4908-a459-97e773231691.webp",
@@ -31,19 +21,8 @@ const artwork={
  "anim/v268.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/d1fa1438-495d-45fc-b0b0-fca1b8cbb8e7.webp",
  "anim/v269.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/c4ff1f77-0770-4080-845a-d66bfc14935c.webp",
  "assets/g53.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/5990a0e6-16a3-44da-94cc-b836c7e63ae5.webp",
- "assets/m0.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/b1ee14ad-d292-4f58-831a-421503b1f514.webp",
  "assets/sv161.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/a6c36dfb-7ec8-42ad-b4bc-ac692e99f881.webp",
  "assets/sv162.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/8d842f8b-0f50-4b57-aa57-f680c721e724.webp",
- "assets/sv172.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/59b56651-9cd2-452a-a4e7-23fe673a71a2.webp",
- "assets/sv174.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/4f634d3d-8e40-46b5-a3d5-10ab2a99f930.webp",
- "assets/sv175.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/cdfdc334-b450-4bf2-88d0-bb8e9c434732.webp",
- "assets/sv176.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/5879769e-025d-4e23-b22a-b920281db675.webp",
- "assets/sv181.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/f62b0ee6-bcf8-489f-955e-2e735159cf8f.webp",
- "assets/sv182.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/c4feb1d0-57d7-4d9e-aa39-c718772ac958.webp",
- "assets/sv186.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/7e01559d-af23-48cf-9f1b-211073ef292d.webp",
- "assets/sv189.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/2cce12b5-4096-4fc7-8034-16d09af36bd0.webp",
- "assets/sv190.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/b7597b6c-875c-4883-9a79-699bf350df09.webp",
- "assets/sv191.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/cc8de5c3-f5d3-4bb6-83b7-ea723fc65b01.webp",
  "assets/sv223.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/38ea00ba-304f-45e6-8153-eb4088cda173.webp",
  "assets/sv240.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/a07b9cf0-4980-4d0d-864a-d6057ae4c5c9.webp",
  "assets/sv241.webp": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JFWOtxaoc9tcDS2ymONVzoKDNk/46007015-1ebc-4788-b965-5f3a8850741c.webp",
@@ -91,25 +70,55 @@ q('.menu').onclick=()=>menu(!q('nav').classList.contains('open'));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!dialog.open)menu(false)});
 function intro(e){e.preventDefault();window.scrollTo({top:0})}
 qa('.brand').forEach(b=>b.onclick=intro);
+// Meet the O's: what you'd guess, then what they're really into. [film, who, card, wrong guess, truth, finder person, what the picture shows]
+const said=/US|CA/.test(document.documentElement.lang)?{Mum:'Mom',Nan:'Grandma',Grandad:'Grandpa'}:{};
+const kin=x=>said[x]||x,next=/US/.test(document.documentElement.lang)?'neighbor':'neighbour';
 const episodes=[
-[190,'Mum rocks.','She said she had enough candles. Turns out she meant it.'],
-[174,'Full throttle.','The best hints are sometimes parked in the garage.'],
-[175,'A hive of activity.','A little detective work goes a long way with a beekeeper.'],
-[176,'A stellar choice.','For the person who knows every constellation but can never find their glasses.'],
-[181,'The boss on the mic.','There’s a very good reason the office party needs a microphone.'],
-[182,'Heavy lifting.','What do you get someone who can already lift both of you?'],
-[186,'Over the fence.','The trick to a good neighbourly gift is knowing when to duck.'],
-[189,'The polite smile.','Everyone knows that face. Time for a second attempt.'],
-[191,'A little bird told us.','Sometimes the person with the sharpest eyes is the hardest one to shop for.'],
-[172,'Nan knows best.','Never underestimate the person in the armchair.']
+['mum',kin('Mum'),kin('Mum'),'candles','She’s into|electric guitar.',1,'unwraps an electric guitar and rocks out'],
+['nan',kin('Nan'),kin('Nan'),'slippers','She’s into|roller disco.',4,'swaps the armchair for roller skates and a disco ball'],
+['grandad',kin('Grandad'),kin('Grandad'),'a cardigan','He’s into|breakdancing.',4,'puts on headphones and spins on his head'],
+['boss','the boss','The boss','a fancy pen','They’re into|karaoke.',3,'unwraps a microphone and sings on the desk'],
+['gym','the gym junkie','Gym junkie','protein powder','They’re into|knitting.',2,'puts down the dumbbell and knits'],
+['neighbour','the grumpy '+next,'The '+next,'earplugs','They’re into|ballet.',2,'unwraps a tutu and pirouettes behind the fence'],
+['dad','Dad','Dad','socks','He’s into|stargazing.',1,'unwraps a giant telescope'],
+['sister','your sister','Your sister','a phone case','She’s into|beekeeping.',2,'puts on a beekeeper’s hat and waves to her bees'],
+['cousin','your cousin','Your cousin','headphones','She’s into|dirt bikes.',2,'pulls a wheelie on a dirt bike'],
+['friend','your friend','Your friend','another candle','She’s into|the drums.',2,'puts down the candle and plays the drums']
 ];
-let episode=0,how=0;
-q('#thumbnails').innerHTML=episodes.map(([id,title],i)=>'<button class="thumb" aria-label="'+esc(title)+'" title="'+esc(title)+'" data-ep="'+i+'"><img loading="lazy" alt="" src="'+sprite('v'+id,true)+'"></button>').join('');
-function showEpisode(i){episode=i;const [id,title,plot]=episodes[i];q('#episode').textContent=title;q('#plot').textContent=plot;q('#show').src=sprite('v'+id,paused);q('#show').alt=title+' '+plot;qa('.thumb').forEach((b,k)=>b.setAttribute('aria-pressed',k===i))}
-q('#nextEpisode').onclick=()=>showEpisode((episode+1)%episodes.length);
+const reel=q('#thumbnails'),film=q('#show'),playFilm=q('#playFilm'),stills=document.currentScript.src.replace(/[^/]*$/,'os/');
+let episode=0,how=0,near=false,seen=false,byHand=false;
+reel.innerHTML=episodes.map(([id,,name],i)=>'<button class="thumb" data-ep="'+i+'"><i><img loading="lazy" alt="" width="400" height="400" src="'+stills+id+'-card.webp"></i>'+esc(name)+'</button>').join('');
+function roll24(){
+ const go=seen&&!dialog.open&&!document.hidden&&(!paused||byHand);
+ if(!go){film.pause();playFilm.hidden=!paused||byHand;return}
+ playFilm.hidden=true;film.play().catch(e=>{if(e.name==='NotAllowedError')playFilm.hidden=false})
+}
+function threadFilm(){
+ const id=episodes[episode][0];film.poster=stills+id+(paused&&!byHand?'-joke.webp':'.webp');
+ if(near&&film.dataset.id!==id){film.dataset.id=id;film.src=stills+id+'.mp4'}
+ roll24()
+}
+function showEpisode(i,tapped){
+ episode=i;const [id,who,,guess,truth,,scene]=episodes[i],[into,love]=truth.split('|');
+ if(tapped)film.removeAttribute('src'),film.dataset.id='',film.load();
+ q('#joke').innerHTML='<p class="guess">You’d guess <s>'+esc(guess)+'</s> for '+esc(who)+'.</p><h3 id="episode">'+into+' <em>'+esc(love)+'</em></h3>';
+ q('#epGift span').textContent='Find a gift for '+who.replace('grumpy ','');film.setAttribute('aria-label','Cartoon: '+who+' '+scene);
+ qa('.thumb').forEach((b,k)=>b.setAttribute('aria-pressed',k===i));
+ const b=reel.children[i];if(tapped)reel.scrollTo({left:b.offsetLeft-(reel.clientWidth-b.offsetWidth)/2,behavior:paused?'auto':'smooth'});
+ threadFilm()
+}
+function reelEnds(){q('#reelBack').hidden=reel.scrollLeft<8;q('#reelOn').hidden=reel.scrollLeft>reel.scrollWidth-reel.clientWidth-8}
+reel.addEventListener('scroll',reelEnds,{passive:true});addEventListener('resize',reelEnds);
+for(const [id,way] of [['#reelBack',-1],['#reelOn',1]])q(id).onclick=()=>reel.scrollBy({left:way*reel.clientWidth*.8,behavior:paused?'auto':'smooth'});
+q('#nextEpisode').onclick=()=>showEpisode((episode+1)%episodes.length,true);
+q('#epGift').onclick=()=>{const [,,name,,,i]=episodes[episode];choose(i,name)};
+playFilm.onclick=()=>{byHand=true;threadFilm()};
+new IntersectionObserver(es=>{if(es.at(-1).isIntersecting){near=true;threadFilm()}},{rootMargin:'600px 0px'}).observe(q('#shorts'));
+new IntersectionObserver(es=>{seen=es.at(-1).isIntersecting;if(seen)q('#shorts').classList.add('told');roll24()},{threshold:.35}).observe(q('.screen'));
+document.addEventListener('visibilitychange',roll24);
 function showStep(i){how=i;qa('.steps button').forEach((b,j)=>b.setAttribute('aria-expanded',j===i));q('#act').src=sprite('v'+[268,267,245,260][i],paused);q('#act').alt=q('.steps button[aria-expanded="true"] b').textContent}
 qa('.steps button').forEach((b,i)=>b.onclick=()=>showStep(i));
-function motion(){html.classList.toggle('paused',paused);const b=q('#pauseAll');b.title=paused?'Resume motion':'Pause motion';b.setAttribute('aria-label',b.title);b.innerHTML=icon(paused?'play':'pause');showStep(how);showEpisode(episode)}
+function motion(){html.classList.toggle('paused',paused);const b=q('#pauseAll');b.title=paused?'Resume motion':'Pause motion';b.setAttribute('aria-label',b.title);b.innerHTML=icon(paused?'play':'pause');byHand=false;q('#shake').src=stills+(paused?'handshake-still.webp':'handshake.webp');showStep(how);showEpisode(episode)}
 q('#pauseAll').onclick=()=>{paused=!paused;motion()};reduced.addEventListener('change',e=>{paused=e.matches;motion()});motion();
 let saved=[];const shelfKey='oohsome-favourites-1';let persistent=true;
 try{saved=JSON.parse(localStorage.getItem(shelfKey)||'[]').filter(find)}catch{persistent=false}
@@ -153,22 +162,23 @@ const title=(s,tag='')=>(tag?'<div class="label">'+esc(tag)+'</div>':'')+'<h2 id
 const btn=(a,label,mod='outline')=>'<button class="btn '+mod+'" data-act="'+a+'">'+label+'</button>';
 function render(name,markup){
  clearTimeout(delay);qa('.transport').forEach(el=>el.remove());page=name;view.innerHTML='<div class="stepview">'+markup+'</div>';q('#back').hidden=historyStack.length===0;
- if(!dialog.open){dialog.showModal()}dialog.scrollTop=0;
+ if(!dialog.open){dialog.showModal();roll24()}dialog.scrollTop=0;
  q('#question').focus({preventScroll:true});mark();
  if(!paused&&['age','interest','budget','who'].includes(name)){
   qa('.choices button,.recipientGrid .person',view).forEach((el,i)=>el.animate([{translate:'0 22px',opacity:.05},{translate:'0 0',opacity:1}],{duration:430,delay:i*26,easing:'cubic-bezier(.2,.9,.1,1)',fill:'backwards'}))
  }
 }
 function showWho(){historyStack=[];render('who',title('Who’s it for<em>?</em>','Gift finder')+'<div class="recipientGrid">'+faces()+'</div>')}
-function choose(i){
- person=i;interest='';budget=0;historyStack=[showWho];
+function choose(i,who=''){
+ person=i;called=who;interest='';budget=0;historyStack=[showWho];
  if(i===6||i===5)showAge();else showInterest()
 }
 function showAge(){
  const ages=person===6?Array.from({length:12},(_,i)=>i+1):[13,14,15,16,17];
- render('age','<div class="pairline"><img src="'+sprite('v266',paused)+'" alt=""><div>'+title('How old are they<em>?</em>',people[person][0])+'</div></div><div class="choices">'+ages.map(age=>'<button class="btn outline" data-age="'+age+'">'+age+(age===1?' year':' years')+'</button>').join('')+'</div><p class="micro">We use the ages in the gift guides. Check the shop’s age information before buying.</p>')
+ render('age','<div class="pairline"><img src="'+sprite('v266',paused)+'" alt=""><div>'+title('How old are they<em>?</em>',called||people[person][0])+'</div></div><div class="choices">'+ages.map(age=>'<button class="btn outline" data-age="'+age+'">'+age+(age===1?' year':' years')+'</button>').join('')+'</div><p class="micro">We use the ages in the gift guides. Check the shop’s age information before buying.</p>')
 }
-function personName(){return people[person][0]+([5,6].includes(person)?' • '+childAge+(childAge===1?' year':' years'):'')}
+let called='';
+function personName(){return (called||people[person][0])+([5,6].includes(person)?' • '+childAge+(childAge===1?' year':' years'):'')}
 const personPool=()=>catalogue.filter(p=>eligible(p,person));
 function showInterest(){
  const pool=personPool();if(!pool.length){render('interest',title('No current matches','Gift finder')+'<p>Try another age or person.</p>'+btn('finder','Start again','hot'));return}const opts=Object.keys(allGroups).filter(key=>pool.some(p=>groups(p).includes(key)));
@@ -220,7 +230,7 @@ function showSaved(){
  historyStack=[];render('saved',title('Saved <em>gifts.</em>')+(saved.length?'<p>'+(persistent?'Your shortlist on this device.':'Saved for this visit.')+'</p><div class="products">'+saved.map(find).map(card).join('')+'</div>':'<div class="pairline"><img src="'+sprite('v242',paused)+'" alt=""><p>Tap the heart on a gift to keep it here.</p></div>')+'<div class="popbuttons">'+btn('finder','Find a gift','hot')+'</div>')
 }
 q('#saved').onclick=showSaved;
-q('.close').onclick=()=>dialog.close();dialog.onclose=()=>{clearTimeout(delay);historyStack=[];page='';dialog.style.animation='';qa('.transport').forEach(el=>el.remove());view.innerHTML=''};
+q('.close').onclick=()=>dialog.close();dialog.onclose=()=>{clearTimeout(delay);roll24();historyStack=[];page='';dialog.style.animation='';qa('.transport').forEach(el=>el.remove());view.innerHTML=''};
 q('#back').onclick=()=>historyStack.pop()?.();
 dialog.addEventListener('click',e=>{const r=dialog.getBoundingClientRect();if(e.target===dialog&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))dialog.close()});
 document.addEventListener('click',e=>{
@@ -232,7 +242,7 @@ document.addEventListener('click',e=>{
  if(d.budget!==undefined)pickBudget(+d.budget);
  if(d.save)save(d.save);
  if(d.gift){historyStack=page==='saved'?[showSaved]:[];selection=(page==='saved'?saved.map(find):current).slice();cursor=selection.indexOf(find(d.gift));detail(q('img',b).getBoundingClientRect())}
- if(d.ep!==undefined)showEpisode(+d.ep);
+ if(d.ep!==undefined)showEpisode(+d.ep,true);
  if(d.act==='finder')showWho();if(d.act==='random')roll();if(d.act==='reveal')reveal();if(d.act==='skip')detail();
  if(d.act==='another'){cursor=(cursor+1)%selection.length;detail()}
 });
